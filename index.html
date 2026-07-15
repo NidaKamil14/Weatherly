@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>Weatherly</h1>
+        <p>Real-Time Weather Dashboard</p>
+    </header>
+
+    <main>
+
+    <section class="search-section">
+        <input type="text" id="searchBox" placeholder="Search city">
+        <button id="searchBtn">Search</button>
+    </section>
+
+    <section class="weather-card">
+
+        <h1 id="temperature">--°</h1>
+        
+        <h2 id="cityName">Search a city</h2>
+        
+        <p id="weatherCondition">---</p>
+
+    </section>
+
+    <section class="weather-details">
+
+        <div class="detail-card">
+            <h4>Humidity</h4>
+            <p id="humidity">--%</p>
+        </div>
+
+        <div class="detail-card">
+            <h4>Wind</h4>
+            <p id="wind">-- m/s</p>
+        </div>
+
+        <div class="detail-card">
+            <h4>Feels Like</h4>
+            <p id="feelsLike">--°</p>
+        </div>
+
+        <div class="detail-card">
+            <h4>Pressure</h4>
+            <p id="pressure">-- hPa</p>
+        </div>
+
+        <div class="detail-card">
+            <h4>Visibility</h4>
+            <p id="visibility">-- km</p>
+        </div>
+
+        <div class="detail-card">
+            <h4>Sunrise</h4>
+            <p id="sunrise">--:-- AM</p>
+        </div>
+
+    </section>
+
+    <!-- 5-Day Forecast -->
+<section class="forecast-section">
+    <h2>5-Day Forecast</h2>
+
+    <div class="forecast-container">
+
+    <div class="forecast-card">
+        <p id="day1">--</p>
+        <img id="icon1" src="https://openweathermap.org/img/wn/01d.png" alt="Weather">
+        <h3 id="temp1">--°</h3>
+    </div>
+
+    <div class="forecast-card">
+        <p id="day2">--</p>
+        <img id="icon2" src="https://openweathermap.org/img/wn/02d.png" alt="Weather">
+        <h3 id="temp2">--°</h3>
+    </div>
+
+    <div class="forecast-card">
+        <p id="day3">--</p>
+        <img id="icon3" src="https://openweathermap.org/img/wn/10d.png" alt="Weather">
+        <h3 id="temp3">--°</h3>
+    </div>
+
+    <div class="forecast-card">
+        <p id="day4">--</p>
+        <img id="icon4" src="https://openweathermap.org/img/wn/04d.png" alt="Weather">
+        <h3 id="temp4">--°</h3>
+    </div>
+
+    <div class="forecast-card">
+        <p id="day5">--</p>
+        <img id="icon5" src="https://openweathermap.org/img/wn/03d.png" alt="Weather">
+        <h3 id="temp5">--°</h3>
+    </div>
+</div>
+</section>
+
+</main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

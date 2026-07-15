@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.28),
+        rgba(0,0,0,.28)
+    ),
+    url("assets/forest.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+
+header{
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1{
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: WHITE;
+}
+
+header p{
+    color: rgba(255,255,255,.85);
+}
+
+main{
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.search-section{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.search-section input{
+
+    width:350px;
+
+    padding:14px 18px;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+}
+
+.search-section input::placeholder{
+    color:rgba(255,255,255,.7);
+}
+
+.search-section input:focus{
+    border-color: #3B82F6;
+}
+
+.search-section button{
+
+    padding:14px 24px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    backdrop-filter:blur(15px);
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.search-section button:hover{
+    background: #1D4ED8;
+}
+
+.weather-card{
+    width: 320px;
+    margin: 25px auto;
+    padding: 35px 40px;
+    min-height: 260px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 28px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,.20);
+    transition: .3s;
+}
+.weather-card h1{
+    color: white;
+    font-size: 4rem;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1;
+    width: 100%;
+    text-align: center;
+}
+
+.weather-card h2{
+    margin: 10px 0 4px;
+}
+
+.weather-card p{
+    margin: 0;
+}
+
+.date{
+    margin-top: 8px;
+    font-size: .9rem;
+}
+
+main{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.weather-details{
+    width: 90%;
+    max-width: 850px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 18px;
+
+    margin: 35px auto;
+}
+
+.detail-card{
+
+    background: rgba(255,255,255,.08);
+
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    transition: .3s;
+}
+
+.detail-card:hover{
+
+    transform: translateY(-4px);
+
+    background: rgba(255,255,255,.12);
+}
+
+.detail-card h4{
+
+    font-size: .9rem;
+
+    font-weight: 500;
+
+    color: rgba(255,255,255,.75);
+
+    margin-bottom: 10px;
+}
+
+.detail-card p{
+
+    font-size: 1.2rem;
+
+    font-weight: 600;
+
+    color: white;
+}
+
+/* Forecast Section */
+
+.forecast-section {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.forecast-section h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.forecast-container {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.forecast-card {
+    width: 120px;
+    padding: 18px;
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255,255,255,0.18);
+
+    color: white;
+
+    transition: 0.3s ease;
+}
+
+.forecast-card:hover {
+    transform: translateY(-5px);
+}
+
+.forecast-card img {
+    width: 55px;
+    margin: 10px 0;
+}
+
+.forecast-card p {
+    font-size: 1rem;
+}
+
+.forecast-card h3 {
+    font-size: 1.4rem;
+}
