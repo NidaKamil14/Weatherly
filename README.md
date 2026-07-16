@@ -56,9 +56,9 @@ Weatherly/
 
 ---
 
-## 📸 Screenshots
+## 📸 Preview
 
-Screenshots will be added soon.
+![Weatherly Preview](assets/Weatherly.png)
 
 ---
 
